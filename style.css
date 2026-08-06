@@ -1568,6 +1568,7 @@ a {
     padding: 3rem 2.2rem;
     display: flex;
     flex-direction: column;
+    justify-content: flex-start; /* Align all content elements to the top of the card */
     align-self: stretch; /* Forces card to stretch to full grid height */
     border: 1px solid rgba(197, 168, 128, 0.12); /* Subtle gold border to stand out on dark bg */
     box-shadow: 0 4px 20px rgba(197, 168, 128, 0.03); /* Subtle yellow/gold glow */
